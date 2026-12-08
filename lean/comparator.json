@@ -1,0 +1,15 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "Nichols072Registry.thm_1_1_dichotomy",
+    "Nichols072Registry.cor_1_2_question_25",
+    "Nichols072Registry.thm_4_2_quandle_recursion"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Nichols072",
+  "theorem_names": [
+    "Nichols072.thm_1_1_dichotomy",
+    "Nichols072.cor_1_2_question_25",
+    "Nichols072.lem_2_2_functoriality",
+    "Nichols072.lem_2_3_skew_deriv",
+    "Nichols072.thm_3_1_diag_2d",
+    "Nichols072.cor_3_2_nonquandle",
+    "Nichols072.lem_4_1_non_2_engel",
+    "Nichols072.thm_4_2_quandle_recursion",
+    "Nichols072.cor_6_2_infinite_racks",
+    "Nichols072.prop_6_3_deg4_relations"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
