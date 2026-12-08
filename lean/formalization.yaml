@@ -301,7 +301,19 @@ review:
   reviewers:
   - Google Gemini
   notes: >-
-    Pending final verification receipts after proving completes.
+    Independent cold verification on Lean 4.35.0 passed all gates with zero errors, zero warnings,
+    zero set_option or maxHeartbeats overrides, zero custom axioms, zero native_decide, and zero
+    sorry outside the two challenge scaffolds: cold scripts/check.sh (4m41s, 2499 jobs, 2.88 GB
+    peak RSS, AUDIT.md match); 13-declaration axiom probe (10 Nichols072 + 3 Nichols072Registry,
+    strictly propext, Classical.choice, Quot.sound); whole-library kernel_replay.sh 6/6 export
+    checkers (35622 records, 517/517 safe names, 2 compiler-generated _unsafe_rec helpers only,
+    SHA-256 7b4a7718063443ffb21c9fdd06a659377fc97061f3e27d1af3d7596139fa1ea6: leanchecker,
+    leanchecker-paranoid, lean4lean 35619, nanoda 37269, con-leche 35622, con-ron 35622) plus
+    standalone nanoda 0.4.32 (37269 declarations, 0 errors) = 7/7; and 7/7 sandboxed lake
+    comparator runs (RegistryChallenge vs RegistrySolution standard, external nanoda 0.4.32,
+    paranoid 35474/35477, and mutated-definition negative control exit 1 on quandleShift; plus
+    full 10-declaration Challenge vs Nichols072 standard, external nanoda 0.4.32, and paranoid
+    35473/35476).
 alignment:
   namespace: Nichols072Registry
   statements:
