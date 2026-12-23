@@ -1,24 +1,25 @@
 # Andruskiewitsch's (2023) trivial-cocycle Nichols algebra problem has a negative answer
 
-**Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))
-
-**Preprint (v2, 20 pages, 3 figures):** [`andruskiewitsch_072_v2.pdf`](andruskiewitsch_072_v2.pdf) · [`andruskiewitsch_072_v2.tex`](andruskiewitsch_072_v2.tex)
-**Zenodo DOI (latest):** https://doi.org/10.5281/zenodo.24912620 (v2: https://doi.org/10.5281/zenodo.25468351 ; v1.12: https://doi.org/10.5281/zenodo.24912621 )
-**Hexagon Math:** https://hexagonmath.org/2612.00639 (`hexagon:2612.00639`)
+**Author:** Dave Goel ([ORCID: 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** v3  
+**Permanent record:** https://mathpreprints.org/LVDON.UGMNC  
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25531344  
+**Preprint (v3, 20 pages, 3 figures):** [`andruskiewitsch_072_v3.pdf`](andruskiewitsch_072_v3.pdf) · [`andruskiewitsch_072_v3.tex`](andruskiewitsch_072_v3.tex)  
+**Zenodo (all versions):** https://doi.org/10.5281/zenodo.24912620  
+**Hexagon Math:** https://hexagonmath.org/2612.00639  
 **Timestamp proofs:** [`timestamps/`](https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/main/timestamps)
 
 ## Summary
 
-In the classification of pointed Hopf algebras over non-abelian groups, Question 25 of Andruskiewitsch's (2023) survey asks whether a finite indecomposable rack of size greater than one with constant cocycle 1 can yield a Nichols algebra of finite Gelfand–Kirillov dimension. We prove that the answer is negative: over any field of characteristic zero, the Nichols algebra $\mathfrak{B}(X, \mathbf{1})$ of a finite rack $X$ with constant cocycle $\mathbf{1}$ has finite Gelfand–Kirillov dimension if and only if $X$ is trivial, in which case it is a polynomial ring. Quantitatively, $\dim \mathfrak{B}^n(X, \mathbf{1}) \ge q(n)$ (distinct-part partitions) for every finite non-quandle rack, and uniformly $\ge \exp\bigl((\frac{1}{2\log 2} - o(1))(\log n)^2\bigr)$ for every non-trivial finite indecomposable quandle, via a short, computer-free proof. These results are verified in Lean.
+In the classification of pointed Hopf algebras over non-abelian groups, Question 25 of Andruskiewitsch's (2023) survey asks whether a finite indecomposable rack of size greater than one with constant cocycle 1 can yield a Nichols algebra of finite Gelfand–Kirillov dimension. We prove that the answer is negative: over any field of characteristic zero, the Nichols algebra $\mathfrak{B}(X, \mathbf{1})$ of a finite rack $X$ with constant cocycle $\mathbf{1}$ has finite Gelfand–Kirillov dimension if and only if $X$ is trivial, in which case it is a polynomial ring. Quantitatively, $\dim \mathfrak{B}^n(X, \mathbf{1}) \ge q(n)$ (distinct-part partitions) for every finite non-quandle rack, and uniformly $\ge \exp\bigl((\frac{1}{2\log 2} - o(1))(\log n)^2\bigr)$ for every non-trivial finite indecomposable quandle, via a short, computer-free proof.
 
-## Lean 4 Verification & Palomar Registration
+## Lean 4 Verification
 
-- **Full Lean 4 comparison (`v2.01`, 10 statements, unconditional):** [`lean/`](https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v2.01/lean) — verified in Lean 4 using only Lean's three standard axioms (zero custom axioms), checked standalone with `lake comparator` using `nanoda` 0.4.32 across all 10 paper statements.
-- **Palomar registration (`3` selected statements):** [PALOMAR-2026-12-09-000038 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000038&version=1) — covers Theorem 1.1, Corollary 1.2, and Theorem 4.2 (kept distinct from the full 10-statement comparison). The dichotomy concerns nonempty finite racks over a field of characteristic zero; the partition bound applies to all finite racks that are not quandles; Theorem 4.2 gives the recursion for quandles with the specified pair of elements, and Lemma 4.1 supplies such a pair for every finite indecomposable quandle with more than one element.
+Lean 4 source: https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v2.01/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry `PALOMAR-2026-12-09-000038` v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000038&version=1 registers 3 selected statements, covering Theorem 1.1, Corollary 1.2, and Theorem 4.2, on tag https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v2.01/lean ). All 10 checked statements (Theorem 1.1 for nonempty finite racks, Corollary 1.2 where the quandle bound is stated for each quandle rather than uniformly across all quandles, Lemmas 2.2 and 2.3, Theorem 3.1, Corollary 3.2 giving the partition bound for all finite racks that are not quandles, Lemma 4.1, Theorem 4.2, Corollary 6.2, and Proposition 6.3) are proved unconditionally using only Lean's three standard axioms. The Hardy–Ramanujan asymptotic for q(n) and rack-independent uniformity in the statement of Corollary 1.2, graded algebra embeddings and unrestricted dimension monotonicity in Lemma 2.2 and Corollary 6.2 (where degreewise linear injections, finite-dimensional or finite-rack dimension bounds, and infinite growth of the finite subrack's algebra are formalized rather than the ambient algebra), arbitrary-rack skew derivations in Lemma 2.3 (where finite racks are required), and Conjecture 6.4 are not formalized in Lean.
 
 ## Rights
 
-- Manuscript (`andruskiewitsch_072_v2.pdf`, `andruskiewitsch_072_v2.tex`): All rights reserved.
+- Manuscript (`andruskiewitsch_072_v3.pdf`, `andruskiewitsch_072_v3.tex`): All rights reserved.
 - `lean/` (tag `v2.01`): Apache License 2.0.
 
 <!-- TIMESTAMP_PROOFS_START -->
