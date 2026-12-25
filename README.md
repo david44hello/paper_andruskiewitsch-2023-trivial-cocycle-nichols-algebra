@@ -15,12 +15,18 @@ In the classification of pointed Hopf algebras over non-abelian groups, Question
 
 ## Lean 4 Verification
 
-Lean 4 source: https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v2.01/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry `PALOMAR-2026-12-09-000038` v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000038&version=1 registers 3 selected statements, covering Theorem 1.1, Corollary 1.2, and Theorem 4.2, on tag https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/v2.01/lean ). All 10 checked statements (Theorem 1.1 for nonempty finite racks, Corollary 1.2 where the quandle bound is stated for each quandle rather than uniformly across all quandles, Lemmas 2.2 and 2.3, Theorem 3.1, Corollary 3.2 giving the partition bound for all finite racks that are not quandles, Lemma 4.1, Theorem 4.2, Corollary 6.2, and Proposition 6.3) are proved unconditionally using only Lean's three standard axioms. The Hardy–Ramanujan asymptotic for q(n) and rack-independent uniformity in the statement of Corollary 1.2, graded algebra embeddings and unrestricted dimension monotonicity in Lemma 2.2 and Corollary 6.2 (where degreewise linear injections, finite-dimensional or finite-rack dimension bounds, and infinite growth of the finite subrack's algebra are formalized rather than the ambient algebra), arbitrary-rack skew derivations in Lemma 2.3 (where finite racks are required), and Conjecture 6.4 are not formalized in Lean.
+Lean 4 source: https://github.com/david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/tree/main/lean (4 headline statements compared in `RegistryChallenge.lean` with `lake comparator` using `nanoda` 0.4.32; 11 library declarations checked). All 11 checked declarations in `Nichols072/Paper/Statements.lean` — including the 4 compared headline theorems (`thm_1_1_dichotomy`, `cor_1_2_question_25`, `cor_1_2_uniform`, `thm_4_2_quandle_recursion`) — are proved unconditionally from Lean's three standard axioms, with no custom axioms, no outside results assumed, and no own steps assumed, covering Theorem 1.1, Corollary 1.2 (both per-rack and the rack-independent uniform quandle bound `cor_1_2_uniform`), Lemmas 2.2 and 2.3, Theorem 3.1, Corollary 3.2, Lemma 4.1, Theorem 4.2, Corollary 6.2, and Proposition 6.3. Version 3 of the paper (and earlier tag `v2.01`) describes the earlier 10-declaration / 3-compared-statement release in which Corollary 1.2's quandle bound was stated per quandle; this release adds `cor_1_2_uniform`, proving the rack-independent uniform threshold `N(ε)` across all finite indecomposable quandles `|X| > 1` and characteristic-zero fields `k`. Not formalized in Lean: the Hardy–Ramanujan asymptotic for `q(n)`, graded algebra embeddings and unrestricted dimension monotonicity in Lemma 2.2 and Corollary 6.2 (where degreewise linear injections, finite-dimensional or finite-rack dimension bounds, and infinite growth of the finite subrack's algebra are formalized rather than the ambient algebra), degree-0 / scalar-factor / `M > |w|` / infinite-rack skew-derivation cases in Lemma 2.3, the separate algebra non-isomorphism statement in Proposition 6.3 (which proves the explicit kernel relations, linear independence, and strict degree-4 dimension drop), and Conjecture 6.4.
+
+Theorem numbers as in version 3 of the paper.
+
+Palomar entry: https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000038&version=2
+
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra/
 
 ## Rights
 
 - Manuscript (`andruskiewitsch_072_v3.pdf`, `andruskiewitsch_072_v3.tex`): All rights reserved.
-- `lean/` (tag `v2.01`): Apache License 2.0.
+- Lean 4 files and repository documentation (`lean/`): Copyright (C) Dave Goel 2026–now. Apache License, Version 2.0.
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
